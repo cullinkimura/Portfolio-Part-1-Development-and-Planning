@@ -1,0 +1,70 @@
+---
+title: "Portfolio Part 1: Development and Planning"
+format: html
+---
+
+# Data Description
+
+#### 1. Identify your data source.
+
+> I was thinking of using the meteorites data from the Tidy Tuesday GitHub database found at https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-06-11. 
+
+#### 2. Describe your data, including variables and data types.
+
+> There are ten total variables in the data, nine if the ID variable is not included. The year the meteorite fell was recorded as an integer and the latitude, longitude, and mass were recorded as a double class variable which is to say that it's a number with a decimal point. The meteorite's name, type, class, and geolocation were recorded as character data types. Whether the meteorite was found on the ground or spotted falling was also recorded as a character data type and should be noted as a variable with two main levels.
+
+#### 3. Identify the research questions you want to answer.
+
+> Have the `mass` of found meteorites changed as `year` increases, how does `class` of meteorite change this? 
+
+# Data Visualization
+
+#### 1. What do you want your final visualizations to look like?
+
+> I would like the final visualization to look like a scatterplot comparing the `year` found on the x axis to the `mass` on the y axis with points color coded by levels of `class` with maybe a regression line. Probably also throwing in multiple bar chart to show the average `mass` of each `class` of found meteorite comparing them to one another over every decade or century.
+
+#### 2. What do you want to highlight on your final visualizations in order to answer your research questions? How do you plan to do that?
+
+> If there appears to be some kind of trend in the points on the graph then the `year` would appear to affect the `mass` of meteorites and if the color coded lines of the regression lines of `class` are possess significantly different slopes from each other then the `class` would have an impact on the `mass` of the meteorites.
+
+#### 3. What is missing from your data or would need to change in your data to create these visualizations?
+
+> I would need to filter the `fall` category such that only the meteorites that were found are included since that's the population of interest.
+
+# Data Cleaning
+
+#### 1. Do you need to reformat any variables into different types (e.g. factors, time, dates, strings)? Or remove information from variable values?
+
+> No.
+
+#### 2. Do you need to deal with any missing data, especially missing data coded other than NA?
+
+> No.
+
+#### 3. Do you need to filter your data? How?
+
+> As mentioned in Question 3 of Data Visualization I would remove the meteorites that recorded `fell` status as opposed to the desired `found` status in the `fall` category. The rest of the three variables that I am observing here do not need to be changed into different types.
+
+#### 4. Do you need to create any new variables? What variables? How?
+
+> I would need to create a variable that sorts the `year` into greater ranges for the bar charts that are comparing the average `mass` of the meteorite `class` to one another in spans of decades or more, still haven't decided.
+
+#### 5. Do you need to add new data (join) to your data? What data? How?
+
+> No.
+
+#### 6. Do you need pivot your data in any way? Why? How?
+
+> No.
+
+#### 7. Do you need to summarize any of the variables? Which ones? How?
+
+> In order to create the bar chart to compare the classes would need to take the average `mass` of the meteorites.
+
+#### 8. What other aspects of your data need to be “fixed” in order to make your data visualizations?
+
+> None that I found so far.
+
+#### 9. Are there any variables you can exclude from your data?
+
+> The location variables can all be removed, as well as `name_type` can be removed. The `fall` variable can also be removed once the filtering is complete. The identifying variables `name` and `id` can be removed as we are not interested in exploring which specific meteorite recorded the highest `mass` or anything like that.
